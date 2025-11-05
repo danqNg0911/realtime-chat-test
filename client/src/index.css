@@ -1,0 +1,80 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* fallback defaults (dark) */
+  --root-bg-color: #0c1317;
+  --app-container-bg-color: #111b21;
+  --app-container-text-color: #e9edef;
+  --panel-bg-color: #111b21;
+  --panel-border-color: #222e35;
+  --muted-text-color: #8696a0;
+  --sidebar-bg-color: #222e35;
+  --sidebar-icon-hover-bg: #41576380;
+  --sidebar-icon-active-bg: #415763;
+  --tooltip-bg-color: #bbbbbb;
+  --tooltip-text-color: #111b21;
+  --badge-bg-color: #fc9f24;
+  --badge-text-color: #111b21;
+  --chip-bg-color: #222e35;
+  --chip-text-color: #e9edef;
+  --accent-bg-color: #415763;
+  --accent-text-color: #e9edef;
+}
+
+/* Light theme overrides */
+.theme-light {
+  --root-bg-color: #f2f2f7;
+  --app-container-bg-color: #ffffff;
+  --app-container-text-color: #1c1c1e;
+  --panel-bg-color: #ffffff;
+  --panel-border-color: #d2d2d7;
+  --muted-text-color: #6b7280;
+  --sidebar-bg-color: #f3f4f6;
+  --sidebar-icon-hover-bg: #e5e7eb;
+  --sidebar-icon-active-bg: #d1d5db;
+  --tooltip-bg-color: #1f2937;
+  --tooltip-text-color: #f9fafb;
+  --badge-bg-color: #f59e0b;
+  --badge-text-color: #1c1c1e;
+  --chip-bg-color: #f3f4f6;
+  --chip-text-color: #1c1c1e;
+  --accent-bg-color: #2563eb;
+  --accent-text-color: #ffffff;
+}
+
+/* Dark theme overrides */
+.theme-dark {
+  --root-bg-color: #0c1317;
+  --app-container-bg-color: #111b21;
+  --app-container-text-color: #e9edef;
+  --panel-bg-color: #111b21;
+  --panel-border-color: #222e35;
+  --muted-text-color: #8696a0;
+  --sidebar-bg-color: #222e35;
+  --sidebar-icon-hover-bg: #41576380;
+  --sidebar-icon-active-bg: #415763;
+  --tooltip-bg-color: #bbbbbb;
+  --tooltip-text-color: #111b21;
+  --badge-bg-color: #fc9f24;
+  --badge-text-color: #111b21;
+  --chip-bg-color: #222e35;
+  --chip-text-color: #e9edef;
+  --accent-bg-color: #415763;
+  --accent-text-color: #e9edef;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}

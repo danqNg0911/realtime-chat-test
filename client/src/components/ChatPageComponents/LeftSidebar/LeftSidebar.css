@@ -1,0 +1,114 @@
+.left-sidebar {
+  background-color: var(--sidebar-bg-color);
+  height: 100%;
+  width: 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left-sidebar .icon-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.left-sidebar .icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.left-sidebar .avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.left-sidebar .avatar .img {
+  width: 2.5rem;
+  height: 2.5rem;
+  font-size: 1rem;
+  border-radius: 50%;
+  /* border: 2px solid #415763; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  object-fit: cover;
+}
+.left-sidebar .avatar .img.no-avatar {
+  border: 2px solid var(--sidebar-icon-active-bg);
+}
+
+.left-sidebar .icon:hover {
+  cursor: pointer;
+  background-color: var(--sidebar-icon-hover-bg);
+}
+
+.left-sidebar .between-icon-vertical-space-filler {
+  height: 60%;
+}
+
+.left-sidebar .active-icon,
+.left-sidebar .active-icon:hover {
+  background-color: var(--sidebar-icon-active-bg);
+}
+
+.left-sidebar .tooltip {
+  position: relative;
+}
+
+.left-sidebar .tooltip .tooltiptext {
+  visibility: hidden;
+  width: max-content;
+  background-color: var(--tooltip-bg-color);
+  color: var(--tooltip-text-color);
+  font-weight: 700;
+  text-align: center;
+  border-radius: 20px;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  position: absolute;
+  z-index: 1;
+  top: 15%;
+  left: 3rem;
+}
+
+.left-sidebar .tooltip .tooltiptext::after {
+  content: "";
+  position: absolute;
+  top: 46%;
+  right: 96%;
+  margin-top: -0.25rem;
+  border-width: 5px;
+  border-style: solid;
+  border-color: transparent var(--tooltip-bg-color) transparent transparent;
+}
+.left-sidebar .tooltip:hover .tooltiptext {
+  visibility: visible;
+}
+
+.left-sidebar .friend-requests-icon-container {
+  position: relative;
+}
+
+.left-sidebar .friend-requests-count {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  width: 1.125rem;
+  height: 1.125rem;
+  font-size: 0.875rem;
+  background-color: var(--badge-bg-color);
+  color: var(--badge-text-color);
+  font-weight: 700;
+  border-radius: 50%;
+  top: 0;
+  right: 0;
+}
